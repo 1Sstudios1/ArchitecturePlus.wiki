@@ -1,0 +1,1 @@
+© [ArchitecturePlus](https://minecraft.curseforge.com/projects/architectureplus) - All rights reserved / `NOT OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG`
